@@ -1,40 +1,86 @@
 {
-  "nombre": "Mi Negocio",
-  "giro": "Negocio local",
-  "ciudad": "Cuautitlán Izcalli",
+  "nombre": "LINTEC",
+  "giro": "Restaurante / Taquería / Cafetería",
+  "ciudad": "iZCALLI",
   "estado": "Estado de México",
-  "telefono": "5512345678",
-  "whatsapp": "525512345678",
-  "direccion": "Av. Principal 123",
-  "instagram": "minegocio",
-  "facebook": "minegocio",
+  "telefono": "+525536507644",
+  "whatsapp": "52+525536507644",
+  "email": "jlvcabrero@outlook.com",
+  "direccion": "AV HIDALGO 46",
+  "instagram": "si",
+  "facebook": "no",
   "horarios": [
-    { "dia": "Lunes - Viernes", "horas": "9:00 - 18:00" },
-    { "dia": "Sábado", "horas": "9:00 - 14:00" },
-    { "dia": "Domingo", "horas": "Cerrado" }
+    {
+      "dia": "Lunes - Viernes",
+      "horas": "9:00 - 18:00"
+    },
+    {
+      "dia": "Sábado",
+      "horas": "9:00 - 18:00"
+    },
+    {
+      "dia": "Domingo",
+      "horas": "Cerrado"
+    }
   ],
-  "headline": "Tu Negocio de Confianza",
-  "subheadline": "Servicio profesional y personalizado para cada cliente",
-  "about": "Somos un negocio local comprometido con la calidad y el servicio al cliente. Llevamos años sirviendo a nuestra comunidad con dedicación y profesionalismo.",
+  "headline": "El Sabor Auténtico de Izcalli",
+  "subheadline": "Tacos, café y antojitos que conquistan cada paladar desde el primer bocado",
+  "about": "En LINTEC, te recibimos con la calidez y el sabor que caracterizan la cocina mexicana. Ubicados en Av. Hidalgo 46, Izcalli, somos el lugar ideal para disfrutar tacos jugosos, café de calidad y antojitos preparados con ingredientes frescos. Ven y vive una experiencia que te hará regresar.",
   "servicios": [
-    { "nombre": "Servicio 1", "descripcion": "Descripción del primer servicio que ofrecemos con calidad garantizada." },
-    { "nombre": "Servicio 2", "descripcion": "Descripción del segundo servicio que ofrecemos con calidad garantizada." },
-    { "nombre": "Servicio 3", "descripcion": "Descripción del tercer servicio que ofrecemos con calidad garantizada." },
-    { "nombre": "Servicio 4", "descripcion": "Descripción del cuarto servicio que ofrecemos con calidad garantizada." },
-    { "nombre": "Servicio 5", "descripcion": "Descripción del quinto servicio que ofrecemos con calidad garantizada." },
-    { "nombre": "Servicio 6", "descripcion": "Descripción del sexto servicio que ofrecemos con calidad garantizada." }
+    {
+      "nombre": "Tacos Artesanales",
+      "descripcion": "Tacos rellenos con guisados tradicionales y tortillas hechas a mano."
+    },
+    {
+      "nombre": "Café de Especialidad",
+      "descripcion": "Bebidas de café calientes y frías para iniciar tu día con energía."
+    },
+    {
+      "nombre": "Desayunos Completos",
+      "descripcion": "Opciones nutritivas y deliciosas para comenzar la mañana perfectamente."
+    },
+    {
+      "nombre": "Antojitos Mexicanos",
+      "descripcion": "Quesadillas, sopes y tostadas con los mejores ingredientes del mercado."
+    },
+    {
+      "nombre": "Orden para Llevar",
+      "descripcion": "Empaque práctico y rápido para disfrutar tu comida donde quieras."
+    },
+    {
+      "nombre": "Servicio en Mesa",
+      "descripcion": "Atención personalizada en un ambiente cómodo, familiar y acogedor."
+    }
   ],
   "por_que_elegirnos": [
-    { "titulo": "Calidad garantizada", "descripcion": "Utilizamos los mejores materiales y técnicas para asegurar resultados excepcionales." },
-    { "titulo": "Servicio personalizado", "descripcion": "Nos adaptamos a tus necesidades específicas para brindarte la mejor experiencia." },
-    { "titulo": "Años de experiencia", "descripcion": "Más de una década respaldando a nuestros clientes con profesionalismo y dedicación." }
+    {
+      "titulo": "Sabor Casero Garantizado",
+      "descripcion": "Cada platillo se prepara con recetas tradicionales y mucho amor mexicano."
+    },
+    {
+      "titulo": "Atención Rápida y Amable",
+      "descripcion": "Nuestro equipo está listo para atenderte con una sonrisa en todo momento."
+    },
+    {
+      "titulo": "Precio Justo",
+      "descripcion": "Comida rica y abundante a precios accesibles para toda la familia."
+    }
   ],
   "resenas": [
-    { "nombre": "María G.", "texto": "Excelente servicio, muy profesionales y puntuales. Lo recomiendo ampliamente." },
-    { "nombre": "Carlos R.", "texto": "Muy buena atención, precios justos y trabajo de calidad. Volveré sin duda." },
-    { "nombre": "Ana L.", "texto": "El mejor negocio de la zona. Siempre quedo satisfecha con el resultado." }
+    {
+      "nombre": "Carlos M.",
+      "texto": "Los tacos de LINTEC son increíbles, siempre frescos y con un sabor inigualable."
+    },
+    {
+      "nombre": "Laura G.",
+      "texto": "El café está delicioso y el servicio es muy amable, ya es mi lugar favorito."
+    },
+    {
+      "nombre": "Roberto S.",
+      "texto": "Excelente comida y precios muy accesibles, lo recomiendo ampliamente en Izcalli."
+    }
   ],
-  "cta": "Contáctanos ahora",
-  "meta_title": "Mi Negocio | Cuautitlán Izcalli",
-  "meta_description": "Negocio local en Cuautitlán Izcalli. Servicio profesional y de calidad para toda la familia."
+  "cta": "¡Visítanos Hoy!",
+  "meta_title": "LINTEC Taquería y Cafetería en Izcalli | Sabor Mexicano",
+  "meta_description": "Visita LINTEC en Av. Hidalgo 46, Izcalli. Tacos artesanales, café de especialidad y desayunos deliciosos. Abierto de lunes a sábado de 9:00 a 18:00 horas."
 }
